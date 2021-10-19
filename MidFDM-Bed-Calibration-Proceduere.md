@@ -35,6 +35,15 @@ If the nozzle has some PLA or ABS stick to it, remove it to have the tip of the 
 
 ### Step 5 - Find the Z Offset
 
+Examples of well sticking filament:
+
+
+
+Examples of not sticking well filament:
+
+![](https://github.com/fab-machines/MidFDM/raw/main/media/bed_calibration/Not_sticking_well.jpeg)
+![](https://github.com/fab-machines/MidFDM/raw/main/media/bed_calibration/Not_sticking_well_2.jpeg)
+![](https://github.com/fab-machines/MidFDM/raw/main/media/bed_calibration/Not_sticking_well._3jpeg)
 
 
 
