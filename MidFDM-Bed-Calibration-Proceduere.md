@@ -6,6 +6,8 @@ Going trough this procedure allows to calibrate or re-calibrate the bed leveling
 * if the initial layer is not sticking well
 * if you did adjust the bed screws
 
+
+
 ### Step 1 - Remove everything from the bed
 
 Before doing anything else, remove anything that is on the machine bed. 
