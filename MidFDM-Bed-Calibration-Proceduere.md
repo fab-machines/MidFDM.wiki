@@ -23,22 +23,22 @@ It's generally recommended to clean the bed anyway also to remove any dirt/dust 
 
 ### Step 3 - Clean the nozzle from any filament residual
 
-If the nozzle has some PLA or ABS stick to it, remove it to have the tip of the extruder free.
+If the nozzle has some PLA or ABS stick to it, remove it to have the tip of the extruder clean:
 
 ![](https://github.com/fab-machines/MidFDM/raw/main/media/bed_calibration/Nozzle_Cleaning_3.jpeg)
 
 ### Step 4 - Prepare for automatic bed leveling
 
 1. switch on the printer
-2. open RepetierHost and connect to the printer
+2. open RepetierHost and connect to the printer:
 
 ![](https://github.com/fab-machines/MidFDM/raw/main/media/bed_calibration/Rep_Connected_Connect.PNG)
 
-3. go to manual tab
+3. go to manual tab:
 
 ![](https://github.com/fab-machines/MidFDM/raw/main/media/bed_calibration/Rep_Connected_Goto_Manual_control.PNG)
 
-4. make sure the hot end is disabled and at room temperature
+4. make sure the hot end is disabled and at room temperature:
 
 ![](https://github.com/fab-machines/MidFDM/blob/main/media/bed_calibration/Rep_Connected_Manual_control_extruder.PNG)
 
@@ -70,7 +70,7 @@ Open cura, and change the Z-Offset:
 
 ![](https://github.com/fab-machines/MidFDM/raw/main/media/bed_calibration/Zoffset.PNG)
 
-As initial value after a (re)calibration 0.4mm is recommended, to avoid the nozzle to scratch on the bed plate.
+As initial value after a (re)calibration **0.4mm** is recommended, to avoid the nozzle to scratch on the bed plate.
 You can decrease the Z offset in decrement of 0.05mm and test every time a print.
 Once the first layer of the print sticks very well, then you have found your Z-Offset value, and you can keep it.
 
