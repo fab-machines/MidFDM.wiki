@@ -79,7 +79,7 @@ Below examples of:
 1. well sticking filament:
 
 ![](https://github.com/fab-machines/MidFDM/raw/main/media/bed_calibration/Well_sticking_2.jpeg)
-![](https://github.com/fab-machines/MidFDM/raw/main/media/bed_calibration/Well_sticking_1.jpeg)
+![](https://github.com/fab-machines/MidFDM/raw/main/media/bed_calibration/Well_sticking.jpeg)
 
 2. not well sticking filament:
 
